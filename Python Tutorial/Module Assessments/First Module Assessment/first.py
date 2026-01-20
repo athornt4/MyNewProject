@@ -1,0 +1,1 @@
+print ("Amy Thornton.  46 Years Old.  I have learned the basic print command for python, that the main definition goes at the end and how to work with GitHub")
